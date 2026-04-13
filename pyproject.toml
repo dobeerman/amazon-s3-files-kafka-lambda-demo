@@ -1,0 +1,8 @@
+[project]
+name = "amazon-s3-files-and-lambda"
+version = "0.1.0"
+description = "Add your description here"
+requires-python = ">=3.14"
+dependencies = [
+    "confluent-kafka>=2.14.0",
+]
